@@ -1,0 +1,58 @@
+{
+    "extraction": [
+        {
+            "document_id": "test-doc-1",
+            "expected": {
+                "parties": ["Acme Corp", "Globex Inc"],
+                "effective_date": "2023-01-01",
+                "term": "12 months",
+                "governing_law": "California",
+                "payment_terms": "Net 30",
+                "auto_renewal": true,
+                "liability_cap": {
+                    "amount": 1000000,
+                    "currency": "USD"
+                },
+                "signatories": [
+                    {
+                        "name": "John Doe",
+                        "title": "CEO"
+                    },
+                    {
+                        "name": "Jane Smith",
+                        "title": "CFO"
+                    }
+                ]
+            }
+        }
+    ],
+    "qa": [
+        {
+            "document_ids": ["test-doc-1"],
+            "question": "What is the liability cap?",
+            "expected": "The liability cap is $1,000,000 USD."
+        },
+        {
+            "document_ids": ["test-doc-1"],
+            "question": "When does the contract auto-renew?",
+            "expected": "The contract automatically renews after the initial 12-month term."
+        }
+    ],
+    "audit": [
+        {
+            "document_id": "test-doc-1",
+            "expected_risks": [
+                {
+                    "severity": "high",
+                    "clause_type": "auto_renewal",
+                    "description": "Auto-renewal with less than 30 days notice"
+                },
+                {
+                    "severity": "medium",
+                    "clause_type": "indemnification",
+                    "description": "Broad indemnification clause"
+                }
+            ]
+        }
+    ]
+}
