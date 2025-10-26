@@ -1,0 +1,36 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Agreement is made between Acme Corp and XYZ Inc, effective as of January 1, 2025.
+
+1. CONFIDENTIALITY
+All information shared shall be kept confidential for a period of 5 years after termination.
+
+2. TERM
+This agreement shall remain in effect for 2 years from the effective date.
+
+3. TERMINATION
+Either party may terminate with 30 days written notice.
+
+4. AUTO-RENEWAL
+This agreement shall automatically renew for successive 1-year periods unless terminated.
+
+5. GOVERNING LAW
+This agreement shall be governed by the laws of California.
+
+6. LIABILITY
+Maximum liability shall not exceed $1,000,000 USD.
+
+7. INDEMNIFICATION
+Standard mutual indemnification applies.
+
+IN WITNESS WHEREOF:
+
+ACME CORP
+By: John Smith
+Title: CEO
+Date: 2025-01-01
+
+XYZ INC
+By: Jane Doe
+Title: CTO
+Date: 2025-01-01

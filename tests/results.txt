@@ -1,0 +1,9 @@
+Test Results: 2/7 passed
+
+Health Check: FAIL
+Document Ingestion: FAIL
+Field Extraction: PASS
+Question Answering: FAIL
+Streaming: FAIL
+Risk Audit: PASS
+Metrics: FAIL
